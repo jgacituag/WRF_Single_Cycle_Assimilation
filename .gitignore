@@ -19,3 +19,4 @@ configs/ws*
 *.png
 *.pdf
 .DS_Store
+docs/

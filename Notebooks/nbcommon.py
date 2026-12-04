@@ -529,6 +529,7 @@ VOCAB = {
         "ss_crps":      r"$\mathrm{SS}_{\mathrm{CRPS}}$",
         "frac_imp":     "fracción que mejora",
         "p_deg":        "fracción que empeora",
+        "frac_tol":     "fracción dentro de la tolerancia",
         "n_echo":       r"miembros con $Z > 0$ dBZ",
         "n_echo_sym":   r"$N_{Z>0}$",
         "nt":           r"iteraciones $N_t$",
@@ -550,6 +551,7 @@ VOCAB = {
         "ss_crps":      r"$\mathrm{SS}_{\mathrm{CRPS}}$",
         "frac_imp":     "fraction improving",
         "p_deg":        "fraction that worsens",
+        "frac_tol":     "fraction within tolerance",
         "n_echo":       r"members with $Z > 0$ dBZ",
         "n_echo_sym":   r"$N_{Z>0}$",
         "nt":           r"iterations $N_t$",
@@ -707,6 +709,7 @@ STEM_EN = (
     ("dispersion", "spread"),
     ("grupos", "groups"),
     ("conteos", "counts"),
+    ("_reducida", "_reduced"),
 )
 
 
